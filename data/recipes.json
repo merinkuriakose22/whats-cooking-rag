@@ -1,0 +1,117 @@
+[
+  {
+    "id": "recipe_001",
+    "name": "Chicken Tomato Rice",
+    "ingredients": [
+      "chicken",
+      "tomato",
+      "rice",
+      "onion",
+      "garlic",
+      "olive oil",
+      "salt",
+      "pepper"
+    ],
+    "pantry_ingredients": [
+      "olive oil",
+      "salt",
+      "pepper"
+    ],
+    "description": "A simple one-pot chicken and tomato rice dish."
+  },
+  {
+    "id": "recipe_002",
+    "name": "Chicken Biryani",
+    "ingredients": [
+      "chicken",
+      "basmati rice",
+      "onion",
+      "tomato",
+      "ginger",
+      "garlic",
+      "yogurt",
+      "biryani masala",
+      "oil",
+      "salt"
+    ],
+    "pantry_ingredients": [
+      "oil",
+      "salt"
+    ],
+    "description": "A fragrant Indian chicken biryani with aromatic spices."
+  },
+  {
+    "id": "recipe_003",
+    "name": "Chicken Fried Rice",
+    "ingredients": [
+      "chicken",
+      "rice",
+      "egg",
+      "onion",
+      "carrot",
+      "soy sauce",
+      "garlic",
+      "oil"
+    ],
+    "pantry_ingredients": [
+      "oil"
+    ],
+    "description": "Chinese-style fried rice with chicken and vegetables."
+  },
+  {
+    "id": "recipe_004",
+    "name": "Tomato Pasta",
+    "ingredients": [
+      "pasta",
+      "tomato",
+      "onion",
+      "garlic",
+      "olive oil",
+      "basil",
+      "parmesan",
+      "salt"
+    ],
+    "pantry_ingredients": [
+      "olive oil",
+      "salt"
+    ],
+    "description": "Simple pasta cooked with a fresh tomato and garlic sauce."
+  },
+  {
+    "id": "recipe_005",
+    "name": "Paneer Butter Masala",
+    "ingredients": [
+      "paneer",
+      "tomato",
+      "onion",
+      "butter",
+      "cream",
+      "ginger",
+      "garlic",
+      "garam masala",
+      "salt"
+    ],
+    "pantry_ingredients": [
+      "salt"
+    ],
+    "description": "Creamy Indian paneer curry in a tomato-based gravy."
+  },
+  {
+    "id": "recipe_006",
+    "name": "Vegetable Fried Rice",
+    "ingredients": [
+      "rice",
+      "carrot",
+      "peas",
+      "onion",
+      "capsicum",
+      "soy sauce",
+      "garlic",
+      "oil"
+    ],
+    "pantry_ingredients": [
+      "oil"
+    ],
+    "description": "Quick fried rice with mixed vegetables and soy sauce."
+  }
+]
